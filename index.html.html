@@ -1,0 +1,111 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>BKK 2026</title>
+<style>
+:root{--bg:#f4f4f2;--sf:#ffffff;--s2:#f9f9f8;--ink:#111111;--mu:#6e6e73;--ln:#e2e2e0;--tg:#efefed}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+body{background:var(--bg);color:var(--ink);font:15px/1.65 -apple-system,"PingFang TC","Noto Sans TC",sans-serif;padding:env(safe-area-inset-top) 0 calc(env(safe-area-inset-bottom) + 56px);-webkit-font-smoothing:antialiased}
+.sf,h1,h2,.fr b{font-family:"Bodoni 72",Didot,"Playfair Display",Georgia,"Songti TC",serif}
+header{text-align:center;padding:36px 20px 10px}header i{display:block;font-style:normal;color:var(--mu);font-size:11px;font-weight:600;letter-spacing:.28em}
+h1{font-size:38px;font-weight:600;letter-spacing:.05em;margin-top:6px}header hr{width:44px;border:0;border-top:1.5px solid var(--ink);margin:14px auto 0}
+#tabs{display:flex;gap:14px;overflow-x:auto;padding:22px 20px 24px;max-width:640px;margin:0 auto;scrollbar-width:none}#tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;width:78px;height:78px;border-radius:50%;border:1px solid var(--ln);background:var(--sf);color:var(--mu);display:flex;flex-direction:column;align-items:center;justify-content:center;font:inherit;line-height:1.25;cursor:pointer}
+.tab b{font-size:17px;font-weight:700;color:var(--ink)}.tab small{font-size:10px;letter-spacing:.06em}
+.tab.on{background:var(--ink);border-color:var(--ink);color:#fff;box-shadow:0 10px 22px rgba(0,0,0,.16)}.tab.on b{color:#fff}.tab.on small{color:rgba(255,255,255,.72)}
+main{padding:0 20px;max-width:640px;margin:0 auto}
+.card{background:var(--sf);border-radius:24px;border:1px solid var(--ln);border-left:5px solid var(--ink);padding:26px 24px;box-shadow:0 6px 24px rgba(0,0,0,.04)}
+.row{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+h2{font-size:22px;font-weight:700;line-height:1.35}
+.tm{display:inline-block;margin:12px 0 10px;padding:4px 13px;border-radius:999px;background:var(--tg);color:var(--ink);font-size:13px;font-weight:600}
+.nt{color:var(--mu);font-size:14.5px;line-height:1.65}
+.map{flex:none;border:1.5px solid var(--ink);border-radius:999px;padding:6px 15px;font-size:13px;font-weight:700;color:var(--ink);text-decoration:none;white-space:nowrap;background:var(--sf)}
+.sd{display:flex;align-items:center;gap:12px;margin:22px 0 14px;color:var(--mu);font-weight:700;font-size:11px;letter-spacing:.18em}
+.sd:before,.sd:after{content:"";flex:1;border-top:1px solid var(--ln)}
+.opts{display:flex;flex-direction:row;gap:12px;overflow-x:auto;padding:2px 2px 6px;scrollbar-width:none}.opts::-webkit-scrollbar{display:none}
+.oc{flex:0 0 162px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;padding:16px 14px;border:1.5px solid var(--ln);background:var(--s2);border-radius:18px}
+.oc.on{border-color:var(--ink);background:var(--sf);box-shadow:0 8px 20px rgba(0,0,0,.08)}
+.oc.on .ocs span{background:var(--ink);color:#fff}
+.ocs{width:100%;cursor:pointer}.ocs span{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:var(--tg);font-size:22px;margin-bottom:12px}
+.ocs b{display:block;font-size:14.5px;font-weight:700;line-height:1.4}
+.oc .map{align-self:flex-start;padding:5px 12px;font-size:12.5px}
+.mv{display:flex;gap:16px;align-items:center;padding:20px 8px 20px 24px}
+.mv i{flex:none;width:50px;height:50px;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center;font-style:normal;font-size:20px;background:var(--sf)}
+.mv b{color:var(--ink);font-size:13px;letter-spacing:.1em}.mv em{color:var(--mu);font-style:normal;font-weight:700;font-size:13px}.mv p{color:var(--mu);font-size:13.5px;margin-top:2px}
+.bp{border-left:1px solid var(--ln);border-top:6px solid var(--ink)}
+.lb{color:var(--ink);font-size:12px;font-weight:700;letter-spacing:.16em;font-family:Georgia,serif}
+.fr{display:flex;justify-content:space-between;align-items:center;margin:20px 0}.fr b{font-size:42px;line-height:1}.fr small{display:block;color:var(--mu);font-size:12px;letter-spacing:.08em;margin-top:5px}
+.fr .ln{flex:1;border-top:1.5px dashed #bcbcbc;margin:0 16px;text-align:center;color:var(--mu);font-size:12px;font-weight:600;padding-top:7px}
+.ft{display:flex;justify-content:space-between;border-top:1.5px dashed var(--ln);padding-top:14px}.ft span{color:var(--mu);font-size:11px;letter-spacing:.12em;display:block;margin-bottom:2px}.ft b{font-size:19px}
+.cl{margin-top:14px;background:var(--tg);border-radius:12px;padding:11px 14px;font-size:13.5px;font-weight:500}
+.nl{margin-top:10px}.nl li{list-style:none;padding:16px 0;border-bottom:1px solid var(--ln);font-size:14.5px;line-height:1.65}.nl li:last-child{border:0;padding-bottom:4px}.nl a{color:var(--ink);font-weight:600}
+</style></head><body>
+<header><i class="sf">THE ROYAL COLLECTION</i><h1>BKK 2026</h1><hr></header>
+<div id="tabs"></div><main id="main"></main>
+<script>
+const G=q=>/^http/.test(q)?q:"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q);
+const mp=q=>`<a class="map" href="${G(q)}" target="_blank" rel="noopener">地圖</a>`;
+const HOTEL="https://maps.app.goo.gl/b8kxw12arDN7P4gX7?g_st=ic";
+const MV={CAR:"🚗",WALK:"🚶",BTS:"🚆",BOAT:"🚤"};
+const mv=(m,n,x)=>({mv:[m,n,x]});
+const D=[
+{d:"12/19",w:"SAT",i:[
+{fl:["TPE","TAIPEI","BKK","BANGKOK","09:25 – 12:35","JX741","STARLUX 經濟艙・A350-900"]},
+mv("CAR","約 40–60 mins","出關後直奔飯店"),
+{h:"相鐵 GRAND FRESA CHECK IN",tm:"12:35 – 16:00",x:"抵達曼谷、出關、放好行李",u:HOTEL},
+mv("WALK","短程","休息後出發"),
+{h:"晚餐前 按摩 / 逛街",tm:"16:30 – 18:15",x:"就在晚餐附近，看當下心情選",o:[["Makkha 按摩","https://maps.app.goo.gl/cs6nYDCNinVTMkUj6?g_st=ic","💆"],["EMSPHERE 逛街","EMSPHERE Bangkok","🛍"],["TORTOISE CORRIDOR","https://maps.app.goo.gl/jip7vTAPLJyfFBdG9?g_st=ic","📍"]]},
+mv("WALK","短程","前往晚餐"),
+{h:"晚餐 Bread Street Kitchen & Bar",tm:"18:30 – 20:00",x:"已預約・威靈頓牛排・The Emsphere",u:"https://maps.app.goo.gl/LW7VjjRoq7tsp3nq5?g_st=ic"},
+{h:"飯後",tm:"20:00 後",x:"看體力選",o:[["逛 7-11 再回飯店","7-Eleven Emsphere Bangkok","🏪"],["散步回家開躺",HOTEL,"🛏"]]}]},
+{d:"12/20",w:"SUN",i:[
+{h:"洽圖洽週末市集",tm:"12:00 – 16:00",x:"週六日 9:00–18:00，預留 3–4 小時。BTS Mo Chit / MRT Chatuchak Park",u:"Chatuchak Weekend Market"},
+mv("BTS","約 2 站","往南回 Ari"),
+{h:"Ari 逛逛",tm:"16:30 – 18:00",x:"BTS Ari，咖啡廳和小店",u:"Ari BTS Station Bangkok"},
+{h:"晚餐 Lay Lao",tm:"18:30",x:"米其林必比登・酥炸豬五花・可能排隊，建議早到",u:"Lay Lao Phahon Yothin 7 Ari Bangkok"}]},
+{d:"12/21",w:"MON",i:[
+{h:"Fran's 早午餐",tm:"11:00",x:"Sathorn",u:"Fran's Sathorn Bangkok"},
+mv("CAR","約 30–40 mins","前往泰服店"),
+{h:"租泰服 + 化妝",tm:"13:00",x:"90 Thanon Wang Doem, Wat Arun。已預約，留意歸還服裝時間",u:"90 Thanon Wang Doem, Wat Arun, Bangkok Yai, Bangkok 10600"},
+mv("WALK","短程","走到鄭王廟"),
+{h:"鄭王廟拍照",tm:"15:00 – 17:00",x:"約 8:00–18:00，只收現金。16:00 後光線最好",u:"Wat Arun Bangkok"},
+{h:"傍晚三選一",tm:"17:30 後",x:"這天偏滿，看體力選",o:[["ICONSIAM 河邊逛街吃飯","ICONSIAM Bangkok","🛍"],["嵩越路 老街散步","Song Wat Road Bangkok","🚶"],["按摩 + Lon Lon 晚餐","Lon Lon Local Diner Bangkok","💆"]]}]},
+{d:"12/22",w:"TUE",i:[
+mv("CAR","單程約 1 hr","建議 Grab"),
+{h:"午餐 吞武里海鮮市場",tm:"11:30",x:"Thonburi Market Place・秤重選海鮮、可代煮・07:00–20:00",u:"58 Borommaratchachonnani Rd, Sala Thammasop, Thawi Watthana, Bangkok 10170"},
+mv("CAR","約 1 hr","回暹羅"),
+{h:"CentralWorld 逛街",tm:"14:30 – 17:30",x:"BTS Chit Lom / Siam",u:"CentralWorld Bangkok"},
+mv("BTS","","前往夜市"),
+{h:"晚餐 朱拉隆功夜市",tm:"18:00",x:"Banthat Thong 路美食街，平日約 16:00–24:00。BTS National Stadium 3 號出口步行約 5 分鐘",u:"Banthat Thong Road food street Bangkok"}]},
+{d:"12/23",w:"WED",i:[
+{h:"BENKOFF 臘腸狗咖啡廳",tm:"11:00",x:"7:30–16:00，座位少。臘腸狗只在特定時段出現，出門前看 IG @benkoff.cafe",u:"BENKOFF Bangkok"},
+{h:"午餐 NEUA.NEUR.BKK",tm:"12:30",x:"267/16 Soi Sukhumvit 63",u:"NEUA.NEUR.BKK 267/16 Soi Sukhumvit 63 Bangkok"},
+{h:"Ekkamai 逛街・點心",tm:"14:00 – 17:30",x:"依當下心情選",o:[["LUMA BANGKOK","LUMA BANGKOK","📍"],["LOFT EYES","LOFT EYES Bangkok","📍"],["Gateway Ekamai","Gateway Ekamai Bangkok","🛍"],["Here Hai (Original shop)","Here Hai Original shop Bangkok","🍽"]]},
+{h:"晚餐 Yum yum 火鍋",tm:"18:00",x:"33/31 Soi Sukhumvit 63",u:"Yum yum 33/31 Soi Sukhumvit 63 Bangkok"}]},
+{d:"12/24",w:"THU",i:[
+{h:"退房，行李寄放飯店櫃台",tm:"11:30",x:"退房時間 12:00",u:HOTEL},
+mv("BTS","Asok → Chit Lom","天橋直達 Big C"),
+{h:"Big C Supercenter Rajdamri 採買伴手禮",tm:"12:00 – 13:30",x:"約 9:00 開，有退稅櫃台，可領紙箱打包",u:"Big C Supercenter Rajdamri"},
+mv("BTS","","回飯店取行李"),
+{h:"取行李，Grab 去機場",tm:"13:45",x:"車程約 38 分鐘，建議 14:45 前到機場",u:HOTEL},
+{fl:["BKK","BANGKOK","TPE","TAIPEI","17:40 – 22:30","JX746","STARLUX 經濟艙・A330-900neo"]}]},
+{k:"INFO",d:"注意",w:"NOTES",n:1,i:[
+"<b>TDAC 入境卡</b>：抵達前 3 天內（含抵達日）上官網填，免費，12/17 起可填。<a href='https://tdac.immigration.go.th'>tdac.immigration.go.th</a>，QR code 存手機",
+"<b>護照・入境規定</b>：出發前再到官方網站確認最新規定",
+"<b>現金</b>：鄭王廟只收現金，先換好泰銖",
+"<b>訂位</b>：Bread Street 18:30（航班延誤先通知店家）；Lon Lon 與泰服店已規劃安排",
+"<b>洽圖洽</b>：全區只有週六日完整營業，12/20 是週日",
+"<b>BENKOFF</b>：每月 16 日公休，12/23 不受影響",
+"<b>12/24</b>：退房 12:00，飯店到機場約 38 分鐘，17:40 起飛建議 14:45 前到",
+"<b>營業時間</b>：出發前再看 Google 地圖確認"]}];
+let S={},cur=0;try{S=JSON.parse(localStorage.getItem("bkk_bw")||"{}")}catch(e){}
+function it(x,k){
+if(x.fl){const f=x.fl;return `<section class="card bp"><div class="lb">BOARDING PASS</div><div class="fr"><div><b>${f[0]}</b><small>${f[1]}</small></div><div class="ln">${f[0]}-${f[2]}</div><div style="text-align:right"><b>${f[2]}</b><small>${f[3]}</small></div></div><div class="ft"><div><span>TIME</span><b>${f[4]}</b></div><div style="text-align:right"><span>FLIGHT</span><b>${f[5]}</b></div></div><div class="cl">${f[6]}</div></section>`}
+if(x.mv){const m=x.mv;return `<div class="mv"><i>${MV[m[0]]}</i><div><b>${m[0]}</b>${m[1]?` · <em>${m[1]}</em>`:""}<p>${m[2]}</p></div></div>`}
+return `<section class="card"><div class="row"><h2>${x.h}</h2>${x.u?mp(x.u):""}</div>${x.tm?`<span class="tm">${x.tm}</span>`:""}${x.x?`<p class="nt">${x.x}</p>`:""}${x.o?`<div class="sd">SELECT DESTINATION</div><div class="opts">${x.o.map((o,j)=>`<div class="oc${S[k]===j?" on":""}"><div class="ocs" onclick="pick('${k}',${j})"><span>${o[2]}</span><b>${o[0]}</b></div>${mp(o[1])}</div>`).join("")}</div>`:""}</section>`}
+function show(){
+document.getElementById("tabs").innerHTML=D.map((x,i)=>`<button class="tab${i==cur?" on":""}" type="button" onclick="go(${i})"><small>${x.k||"D"+(i+1)}</small><b>${x.d}</b><small>${x.w}</small></button>`).join("");
+const x=D[cur];
+document.getElementById("main").innerHTML=x.n?`<section class="card"><h2>注意事項</h2><ul class="nl">${x.i.map(t=>`<li>${t}</li>`).join("")}</ul></section>`:x.i.map((a,j)=>it(a,cur+"-"+j)).join("")}
+function go(i){cur=i;show();scrollTo(0,0)}
+function pick(k,j){S[k]=S[k]===j?undefined:j;try{localStorage.setItem("bkk_bw",JSON.stringify(S))}catch(e){}const y=scrollY;show();scrollTo(0,y)}
+show();
+</script></body></html>
